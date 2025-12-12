@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hopela – Hébergement de serveurs & VPS haute performance 🇫🇷
 
-<!--
-**hopela-fr/hopela-fr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hopela est une société française spécialisée dans l’hébergement de serveurs de jeux, VPS et solutions cloud professionnelles.
 
-Here are some ideas to get you started:
+🌐 Site officiel : https://hopela.fr
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Nos services
+
+- Hébergement de serveurs de jeux (Minecraft, Palworld, ARK Survival Ascended, FiveM, RedM, Garry’s Mod…)
+- VPS Linux & Windows
+- Serveurs dédiés Ryzen (5800X / 7950X)
+- Stockage cloud sécurisé
+- Protection Anti-DDoS avancée
+- Support technique réactif 24/7
+
+---
+
+## ⚙️ Infrastructure
+
+- CPU AMD Ryzen haute fréquence
+- SSD / NVMe
+- Réseau 10 Gbps
+- Anti-DDoS professionnel
+- Hébergement en France 🇫🇷
+- Données sous contrôle direct (pas de cloud public tiers)
+
+---
+
+## 🔗 Liens utiles
+
+- Site : https://hopela.fr  
+- Wiki & documentation : https://hopela.fr/wiki  
+- Espace client : https://client.hopela.fr  
+
+---
+
+**Hopela** accompagne particuliers, communautés gaming et professionnels avec des solutions fiables et performantes.
